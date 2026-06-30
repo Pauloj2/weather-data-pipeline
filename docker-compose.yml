@@ -1,0 +1,11 @@
+services:
+  coleta-clima:
+    build:
+      context: ./app
+      dockerfile: Dockerfile
+    image: api-clima-docker:latest
+    container_name: coleta-clima
+    # Mapeia a pasta "dados" do host para "/dados" do container (volume)
+    volumes:
+      - ./dados:/dados
+    restart: "no"

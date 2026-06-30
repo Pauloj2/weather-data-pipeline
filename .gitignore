@@ -1,0 +1,21 @@
+# Arquivos gerados pela aplicação
+dados/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Power BI (temporários)
+*.tmp
+~$*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
